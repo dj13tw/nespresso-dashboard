@@ -4,7 +4,7 @@
 資料來源（皆為證交所、期交所公開資料）：
 - 期交所 OpenAPI PutCallRatio：臺指選擇權 Put/Call 比（一次給近 20 個交易日）
 - 期交所 OpenAPI 三大法人-區分各期貨契約：外資臺股期貨淨未平倉（只給最新一日，每天累積）
-- 證交所 FMTQIK：每日加權指數收盤與漲跌（本月與上月）
+- 證交所 FMTQIK（備援：FinMind 開放資料）：每日加權指數收盤與漲跌（本月與上月）
 - 證交所 BFI82U：外資及陸資買賣超（最新一日，每天累積；另取本月累計）
 - 證交所 MI_MARGN：融資金額餘額（最新一日，每天累積）
 - FinMind 開放資料（備援：證交所 STOCK_DAY）：台積電（2330）每日收盤
@@ -101,11 +101,23 @@ def month_starts(n):
 
 
 def taiex(months):
+    """加權指數每日收盤。先用證交所 FMTQIK；被封鎖時改用 FinMind 開放資料（data_id=TAIEX）。"""
     rows = {}
-    for first in month_starts(months):
-        d = get_json(f"{TWSE}/afterTrading/FMTQIK?response=json&date={first:%Y%m%d}", twse=True)
-        for r in d.get("data", []) if d.get("stat") == "OK" else []:
-            rows[roc_to_iso(r[0])] = {"close": num(r[4]), "change": num(r[5])}
+    try:
+        for first in month_starts(months):
+            d = get_json(f"{TWSE}/afterTrading/FMTQIK?response=json&date={first:%Y%m%d}", twse=True)
+            for r in d.get("data", []) if d.get("stat") == "OK" else []:
+                rows[roc_to_iso(r[0])] = {"close": num(r[4]), "change": num(r[5])}
+        return rows
+    except Exception as e:  # noqa: BLE001
+        print(f"  證交所加權指數失敗，改用 FinMind：{e}", file=sys.stderr)
+    start = month_starts(months)[0]
+    d = get_json(f"https://api.finmindtrade.com/api/v4/data?dataset=TaiwanStockPrice&data_id=TAIEX"
+                 f"&start_date={start:%Y-%m-%d}")
+    rows.update({r["date"]: {"close": float(r["close"]), "change": float(r["spread"])}
+                 for r in d.get("data") or [] if r.get("close")})
+    if not rows:
+        raise RuntimeError("加權指數：證交所和 FinMind 都沒有資料")
     return rows
 
 
@@ -186,7 +198,7 @@ def main():
     oi = safe("期交所 外資期貨未平倉", futures_oi)
     # 第一次執行時補足約 6 個月；之後只抓本月與上月
     months = lambda key: 2 if len(old.get(key, {})) >= 100 else 6  # noqa: E731
-    tx = safe("證交所 加權指數", lambda: taiex(months("taiex")))
+    tx = safe("加權指數", lambda: taiex(months("taiex")))
     ts = safe("台積電", lambda: tsmc(months("tsmc")))
     fd = safe("證交所 外資買賣超", foreign_day)
     mg = safe("證交所 融資餘額", margin)
