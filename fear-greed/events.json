@@ -99,5 +99,21 @@
         "url": "https://abcnews.com/Business/stocks-tumble-tech-sell-off-resumes-nvidia-falls/story?id=138442070"
       }
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "cat": "company",
+    "title": "黃仁勳赴美國國會作證",
+    "detail": "黃仁勳就輝達的國安與防範間諜相關疑慮，接受眾議院外交、情報與中國特設委員會閉門訊問。當天輝達領漲 AI 股，S&P 500 盤中約漲 0.8%、Nasdaq 約漲 1.3%。",
+    "sources": [
+      {
+        "name": "Axios（行程）",
+        "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"
+      },
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html"
+      }
+    ]
   }
 ]
