@@ -115,5 +115,23 @@
         "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html"
       }
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "time": "10:00",
+    "session": "intraday",
+    "cat": "company",
+    "title": "黃仁勳出席參議院公開聽證",
+    "detail": "黃仁勳首度在參議院銀行委員會公開聽證中接受質詢，是 12/1 眾議院閉門訊問後的第一場公開場合。當天輝達下跌，道瓊連漲 7 天後中止（約 −0.2%），S&P 500 持平、Nasdaq 約 +0.3%。",
+    "sources": [
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html"
+      },
+      {
+        "name": "Kiplinger",
+        "url": "https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
+      }
+    ]
   }
 ]
