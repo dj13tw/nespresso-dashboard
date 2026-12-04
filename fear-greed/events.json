@@ -133,5 +133,23 @@
         "url": "https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
       }
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "time": "08:30",
+    "session": "pre",
+    "cat": "macro",
+    "title": "非農意外減少、AI 股續跌",
+    "detail": "11 月非農就業意外減少 6,000 人（市場預期增加 8.6 萬人），加上 AI 股賣壓擴大、比特幣跌破 5 萬美元，Nasdaq 收跌約 2%，道瓊跌 0.77%，抹去本週漲幅。",
+    "sources": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+      },
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+      }
+    ]
   }
 ]
