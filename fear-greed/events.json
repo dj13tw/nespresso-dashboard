@@ -151,5 +151,38 @@
         "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
       }
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "cat": "policy",
+    "title": "美收緊 AI 晶片管制、台股重挫",
+    "detail": "美國 BIS 新規防堵跨國租用先進 AI 晶片，輝達重新檢視台灣供應鏈出貨流向。台股 12/7 重挫 2,077 點（−5.07%），史上第 4 大收盤跌點；台積電跌 120 元，PCB、玻纖布族群跌停，日韓股市跌幅不到 1%。",
+    "sources": [
+      {
+        "name": "中央社",
+        "url": "https://www.cna.com.tw/news/afe/202612070138.aspx"
+      },
+      {
+        "name": "鉅亨網",
+        "url": "https://news.cnyes.com/news/id/6682945"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "session": "intraday",
+    "cat": "company",
+    "title": "輝達延後提交季報",
+    "detail": "輝達延後提交季度財報，成為 S&P 500 最大拖累；晶片股再跌，Tesla 與 SpaceX 終止合併談判。S&P 500 跌約 1%、Nasdaq 跌約 1.5%，市場關注週三 Fed 決議。",
+    "sources": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+      },
+      {
+        "name": "AP（KRMG）",
+        "url": "https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/"
+      }
+    ]
   }
 ]
