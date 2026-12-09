@@ -184,5 +184,23 @@
         "url": "https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/"
       }
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "time": "14:00",
+    "session": "intraday",
+    "cat": "macro",
+    "title": "Fed 升息 1 碼至 4–4.25%",
+    "detail": "Fed 今年第二度升息，並暗示 2027 年還會再升兩次（中位數預估 2027 年底 4.6%）。S&P 500 宣布後盤中一度跌 1.4%，尾盤收復跌幅、收平；10 年期美債殖利率降到 4.92%。",
+    "sources": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+      },
+      {
+        "name": "Kiplinger",
+        "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+      }
+    ]
   }
 ]
