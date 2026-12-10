@@ -202,5 +202,22 @@
         "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "session": "intraday",
+    "cat": "macro",
+    "title": "CPI 與升息疑慮、美股重挫",
+    "detail": "CPI 報告加上 Fed 暗示續升息，AI 股賣壓再起；輝達支持的資料中心專案暫停、黃仁勳國會聽證受關注，輝達跌約 5.5%、逼近今年低點。道瓊跌約 1,500 點（約 −3.1%），S&P 500 約 −2.9%、Nasdaq 約 −3%（以媒體報導為準）。",
+    "sources": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+      },
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+      }
+    ]
   }
 ]
