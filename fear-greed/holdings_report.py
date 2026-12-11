@@ -8,7 +8,8 @@
       [--prices prices.json] [--notes notes.json] --out-holdings out.json --out-prices prices_out.json
 
 in.json        [{code,name,market:"TW"|"US",board:"上市"|"上櫃",kind:"stock"|"etf",sector,role:"核心"|"衛星",
-                 shares,cost, price?,price_date?(美股手動價格)}]
+                 shares,cost, price?,price_date?(美股手動價格), rev_month?,rev_yoy?,rev_mom?,rev_cum_yoy?,rev_remark?
+                 (上一次的營收；新月份還沒公布時沿用)}]
 account.json   {"cash_twd": <台股帳戶現金>, "usd_twd": <美元兌台幣匯率>}
 prices.json    上次輸出的價格歷史 {rows:[{code,date,close}]}，用來累積，避免每天重抓歷史
 notes.json     {"<code>": {"date","text","url","source","tone":"pos"|"neg"|"neutral"}}  人工整理的新聞摘要
@@ -229,7 +230,11 @@ def main():
     for h in tw:
         s = sorted(hist.get(h["code"], {}).items())[-KEEP:]
         closes = [c for _, c in s]
-        m = {"rev": rev.get(h["code"]), "note": notes.get(h["code"])}
+        # 新月份的營收還沒公布時（各公司公布日期不同），沿用輸入裡上一次的營收，避免誤判成「沒有資料」
+        prev_rev = ({"month": h["rev_month"], "yoy": h.get("rev_yoy"), "mom": h.get("rev_mom"),
+                     "cum_yoy": h.get("rev_cum_yoy"), "remark": h.get("rev_remark", "")}
+                    if h.get("rev_month") and h.get("rev_yoy") is not None and h.get("rev_cum_yoy") is not None else None)
+        m = {"rev": rev.get(h["code"]) or prev_rev, "note": notes.get(h["code"])}
         if closes:
             last = closes[-1]
             m.update(date=s[-1][0], close=last, days=len(closes), ma20=ma(closes, 20), ma60=ma(closes, 60),
