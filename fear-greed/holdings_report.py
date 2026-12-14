@@ -223,6 +223,20 @@ def main():
     for code, (d, c) in latest_quotes().items():
         if code in hist:
             hist[code][d] = c
+    # 證交所的當日行情檔有時會被擋：若有持股的最新價格落後其他持股，改向 FinMind 補抓最近 10 天
+    newest = max((max(s) for s in hist.values() if s), default=None)
+    since = (datetime.now(TPE).date() - timedelta(days=10)).isoformat()
+    for h in tw:
+        s = hist.get(h["code"]) or {}
+        if newest and s and max(s) < newest:
+            try:
+                d = get_json(f"https://api.finmindtrade.com/api/v4/data?dataset=TaiwanStockPrice"
+                             f"&data_id={h['code']}&start_date={since}")
+                for r in d.get("data") or []:
+                    if r.get("close"):
+                        s[r["date"]] = float(r["close"])
+            except Exception as e:  # noqa: BLE001
+                print(f"⚠️ {h['code']} 最新價格補抓失敗：{e}", file=sys.stderr)
     print("月營收…")
     rev = revenues()
 
