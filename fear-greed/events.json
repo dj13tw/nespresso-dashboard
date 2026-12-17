@@ -219,5 +219,22 @@
         "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
       }
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "session": "intraday",
+    "cat": "policy",
+    "title": "商務部長聽證緩解疑慮、科技股大漲",
+    "detail": "商務部長 Lutnick 在參議院銀行委員會就晶片出口管制作證，市場解讀為輝達相關疑慮降溫；輝達大漲約 9～12%，美光財報前走高。S&P 500 收漲約 3.2% 至 7,196.60，Nasdaq 約 +4.1%（以媒體報導為準）。",
+    "sources": [
+      {
+        "name": "Seattle Times (AP)",
+        "url": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-thursday-12-17-2026/"
+      },
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-jump-lutnick-testimony-163400916.html"
+      }
+    ]
   }
 ]
