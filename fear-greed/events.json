@@ -236,5 +236,22 @@
         "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-jump-lutnick-testimony-163400916.html"
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "session": "intraday",
+    "cat": "policy",
+    "title": "國會通過晶片管制法案、晶片股走低",
+    "detail": "美國國會通過一項防止最先進美國晶片流向中國的法案，輝達帶領晶片股下跌。S&P 500 收跌約 0.4% 至 7,318.07，結束連漲 4 天；Nasdaq 約 −1.1%（以媒體報導為準）。",
+    "sources": [
+      {
+        "name": "Seattle Times (AP)",
+        "url": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-tuesday-12-22-2026/"
+      },
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+      }
+    ]
   }
 ]
