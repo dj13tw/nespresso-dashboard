@@ -253,5 +253,22 @@
         "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
       }
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "session": "intraday",
+    "cat": "policy",
+    "title": "美中同意延長貿易休兵 6 個月",
+    "detail": "美國與中國同意將貿易休兵延長 6 個月，平安夜半日交易美股走高。S&P 500 收漲約 0.7% 至 7,430.92，Nasdaq 約 +0.6%；費城半導體指數本週累計約 −4.4%（以媒體報導為準）。",
+    "sources": [
+      {
+        "name": "Reuters via The Spokesman-Review",
+        "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"
+      },
+      {
+        "name": "Kitco (Reuters)",
+        "url": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+      }
+    ]
   }
 ]
